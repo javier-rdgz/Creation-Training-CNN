@@ -1,0 +1,19 @@
+# Core deep learning stack
+tensorflow==2.19.0
+numpy>=1.26.0,<2.2.0
+
+# Data analysis and visualisation
+pandas>=2.2.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+scikit-learn>=1.4.0
+
+# Image processing
+Pillow>=10.0.0
+
+# API
+Flask>=3.0.0
+
+# Notebook environment
+jupyterlab>=4.0.0
+ipython>=8.0.0

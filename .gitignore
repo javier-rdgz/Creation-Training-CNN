@@ -1,0 +1,76 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging and build artifacts
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# TensorFlow / Keras generated files
+logs/
+tensorboard/
+*.tfevents.*
+checkpoints/
+saved_model/
+*.keras
+*.h5
+*.hdf5
+*.pb
+
+# Local datasets and large data folders
+data/
+dataset/
+datasets/
+Brain Tumor MRI Dataset/
+Training/
+Testing/
+train/
+val/
+test/
+
+# Trained models and generated outputs
+models/
+outputs/
+results/
+reports/
+
+# Temporary and compressed files
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tmp
+*.bak
+
+# Keep repository documentation and dependency files tracked
+!README.md
+!LICENSE
+!requirements.txt
+!.gitignore
