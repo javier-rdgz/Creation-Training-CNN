@@ -277,12 +277,6 @@ Por tamaño y buenas prácticas, no se recomienda subir directamente a GitHub:
 
 ---
 
-## Autor
-
-Proyecto desarrollado por **Javier Rodriguez Ruiz** como proyecto final de Deep Learning.
-
----
-
 ## Licencia
 
 Este proyecto se distribuye bajo la licencia MIT. Consulta el archivo `LICENSE` para más información.
